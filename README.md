@@ -8,6 +8,10 @@ A Model Context Protocol (MCP) server for converting Markdown content to interac
 
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yuchenssr-mindmap-mcp-server).
+
 ## Installation
 
 ```bash
